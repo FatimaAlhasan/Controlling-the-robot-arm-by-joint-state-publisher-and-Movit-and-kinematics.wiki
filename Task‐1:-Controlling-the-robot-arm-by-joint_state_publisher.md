@@ -5,6 +5,7 @@
 Source of the ROS environment:   
 
  * `source /opt/ros/noetic/setup.bash`
+ 
  Creat a ROS workspace: 
  
 * `mkdir -p ~/catkin_ws/src
