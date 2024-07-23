@@ -54,7 +54,5 @@ sudo chmod +x joint_states_to_gazebo.py`
 > `roslaunch robot_arm_pkg check_motors_gazebo.launch
 rosrun robot_arm_pkg joint_states_to_gazebo.py`
  
-
-
-
-
+![png](https://github.com/user-attachments/assets/0584998f-eae2-4708-845b-72548ed39b72)
+![-](https://github.com/user-attachments/assets/d6baee85-ff29-4ffe-a052-c588c88ea6e0)
